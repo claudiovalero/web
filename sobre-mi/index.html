@@ -27,27 +27,108 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-  <!-- La entidad Person completa está en la portada (#person); aquí solo se referencia -->
+  <!-- Misma entidad Person que la portada (mismo @id): Google valida cada página por separado -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://claudiovalero.com/#person",
+        "name": "Claudio Valero",
+        "alternateName": "Claudio Valero Martínez",
+        "givenName": "Claudio",
+        "familyName": "Valero Martínez",
+        "url": "https://claudiovalero.com/",
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://claudiovalero.com/#foto",
+          "url": "https://claudiovalero.com/foto-claudio-valero.jpg",
+          "width": 1200,
+          "height": 1200,
+          "caption": "Claudio Valero"
+        },
+        "jobTitle": "Coordinador editorial",
+        "description": "Coordinador editorial de ADSLZone, donde trabaja desde 2013, y creador de contenido sobre tecnología y actualidad política, económica y social.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad de Alicante",
+          "url": "https://www.ua.es/"
+        },
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Ciencias Empresariales",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad de Alicante"
+          }
+        },
+        "worksFor": {
+          "@type": "NewsMediaOrganization",
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/"
+        },
+        "knowsAbout": [
+          "Periodismo tecnológico",
+          "Telecomunicaciones",
+          "Operadores",
+          "Inteligencia artificial",
+          "SEO",
+          "Estrategia de contenidos",
+          "Actualidad política",
+          "Economía"
+        ],
+        "nationality": {
+          "@type": "Country",
+          "name": "España"
+        },
+        "sameAs": [
+          "https://www.adslzone.net/autor/cvalero/",
+          "https://www.tiktok.com/@claudio_valero",
+          "https://www.instagram.com/claudiovalero/",
+          "https://www.youtube.com/@ClaudioValero",
+          "https://www.linkedin.com/in/claudiovalero/",
+          "https://x.com/claudio_valero",
+          "https://www.facebook.com/claudiovalero"
+        ]
+      },
       {
         "@type": "ProfilePage",
         "@id": "https://claudiovalero.com/sobre-mi/#webpage",
         "url": "https://claudiovalero.com/sobre-mi/",
         "name": "Sobre mí · Claudio Valero",
         "inLanguage": "es-ES",
-        "isPartOf": { "@id": "https://claudiovalero.com/#website" },
-        "mainEntity": { "@id": "https://claudiovalero.com/#person" },
-        "breadcrumb": { "@id": "https://claudiovalero.com/sobre-mi/#breadcrumb" }
+        "isPartOf": {
+          "@id": "https://claudiovalero.com/#website"
+        },
+        "mainEntity": {
+          "@id": "https://claudiovalero.com/#person"
+        },
+        "breadcrumb": {
+          "@id": "https://claudiovalero.com/sobre-mi/#breadcrumb"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://claudiovalero.com/#foto"
+        },
+        "dateModified": "2026-12-01"
       },
       {
         "@type": "BreadcrumbList",
         "@id": "https://claudiovalero.com/sobre-mi/#breadcrumb",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://claudiovalero.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Sobre mí", "item": "https://claudiovalero.com/sobre-mi/" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://claudiovalero.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sobre mí",
+            "item": "https://claudiovalero.com/sobre-mi/"
+          }
         ]
       }
     ]
