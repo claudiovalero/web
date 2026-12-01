@@ -7,6 +7,7 @@
   <meta name="description" content="Biografía de Claudio Valero: coordinador editorial de ADSLZone desde 2013, estudió Ciencias Empresariales en la Universidad de Alicante y crea contenido de actualidad en TikTok, Instagram y YouTube.">
   <link rel="canonical" href="https://claudiovalero.com/sobre-mi/">
   <meta name="author" content="Claudio Valero">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 
   <meta property="og:site_name" content="Claudio Valero">
   <meta property="og:locale" content="es_ES">
@@ -15,6 +16,9 @@
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://claudiovalero.com/sobre-mi/">
   <meta property="og:image" content="https://claudiovalero.com/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Claudio Valero, coordinador editorial de ADSLZone y creador de contenido">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@claudio_valero">
 
@@ -134,7 +138,7 @@
     }
     header img{
       width:84px; height:84px;
-      border-radius: 28px;
+      border-radius: 50%;
       object-fit:cover;
       flex:none;
       box-shadow: 0 10px 28px rgba(0,0,0,.10);
@@ -194,6 +198,12 @@
       explico las noticias y cómo afectan a nuestro día a día, en vídeo corto y con un lenguaje directo.
     </p>
 
+    <h2 id="contacto">Contacto</h2>
+    <p>
+      Para colaboraciones, prensa o propuestas profesionales, escríbeme a
+      <a id="email" href="#contacto">claudiovm+web [arroba] gmail.com</a>.
+    </p>
+
     <h2>Perfiles oficiales</h2>
     <ul>
       <li><a href="https://www.adslzone.net/autor/cvalero/" rel="noopener me" target="_blank">Artículos en ADSLZone</a></li>
@@ -207,5 +217,16 @@
 
     <footer>© 2026 Claudio Valero</footer>
   </main>
+
+  <!-- El email se compone al cargar para que los robots de spam no lo lean tal cual -->
+  <script>
+    (function () {
+      var a = document.getElementById('email');
+      if (!a) return;
+      var e = ['claudiovm', 'web'].join('+') + '@' + 'gmail.com';
+      a.href = 'mailto:' + e + '?subject=' + encodeURIComponent('Contacto desde claudiovalero.com');
+      a.textContent = e;
+    })();
+  </script>
 </body>
 </html>

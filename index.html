@@ -9,6 +9,7 @@
   <meta name="description" content="Web oficial de Claudio Valero, coordinador editorial de ADSLZone y creador de contenido. En ADSLZone desde 2013. Biografía y perfiles oficiales.">
   <link rel="canonical" href="https://claudiovalero.com/">
   <meta name="author" content="Claudio Valero">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 
   <meta property="og:site_name" content="Claudio Valero">
   <meta property="og:locale" content="es_ES">
@@ -19,7 +20,9 @@
   <meta property="profile:last_name" content="Valero">
   <meta property="og:url" content="https://claudiovalero.com/">
   <meta property="og:image" content="https://claudiovalero.com/og.jpg">
-  <meta property="og:image:alt" content="Claudio Valero">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Claudio Valero, coordinador editorial de ADSLZone y creador de contenido">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@claudio_valero">
   <meta name="twitter:creator" content="@claudio_valero">
@@ -33,11 +36,16 @@
         "@type": "Person",
         "@id": "https://claudiovalero.com/#person",
         "name": "Claudio Valero",
+        "alternateName": "Claudio Valero Martínez",
+        "givenName": "Claudio",
+        "familyName": "Valero Martínez",
         "url": "https://claudiovalero.com/",
         "image": {
           "@type": "ImageObject",
           "@id": "https://claudiovalero.com/#foto",
-          "url": "https://claudiovalero.com/avatar.jpg",
+          "url": "https://claudiovalero.com/foto-claudio-valero.jpg",
+          "width": 1200,
+          "height": 1200,
           "caption": "Claudio Valero"
         },
         "jobTitle": "Coordinador editorial",
@@ -78,7 +86,8 @@
         "inLanguage": "es-ES",
         "isPartOf": { "@id": "https://claudiovalero.com/#website" },
         "mainEntity": { "@id": "https://claudiovalero.com/#person" },
-        "primaryImageOfPage": { "@id": "https://claudiovalero.com/#foto" }
+        "primaryImageOfPage": { "@id": "https://claudiovalero.com/#foto" },
+        "dateModified": "2026-12-01"
       },
       {
         "@type": "WebSite",
@@ -248,13 +257,13 @@
       width: 128px;
       height: 128px;
       margin: 0 auto 18px;
-      border-radius: 40px;
+      border-radius: 50%;
       overflow:hidden;
 
       box-shadow:
         0 14px 38px rgba(0,0,0,.10),
         inset 0 1px 0 rgba(255,255,255,.60);
-      background: rgba(255,255,255,.55);
+      background: #1b2140;
     }
     .avatar img{
       width:100%;
@@ -394,7 +403,7 @@
 <body>
   <main class="card" id="card">
     <div class="avatar">
-      <img src="/avatar.jpg" alt="Claudio Valero">
+      <img src="/avatar.jpg" alt="Claudio Valero" width="128" height="128" fetchpriority="high">
     </div>
 
     <h1>Claudio Valero</h1>
@@ -466,12 +475,12 @@
         YouTube
       </a>
 
-      <a class="btn" href="mailto:claudiovm@gmail.com" aria-label="Email">
+      <a class="btn" href="/sobre-mi/#contacto" aria-label="Contacto">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <rect x="3.5" y="6.5" width="17" height="11" rx="2"></rect>
           <polyline points="5.5,8 12,13 18.5,8"></polyline>
         </svg>
-        Email
+        Contacto
       </a>
     </section>
 
@@ -498,14 +507,6 @@
 
       window.addEventListener('deviceorientation', onMove, { passive:true });
 
-      // Fallback desktop: tiny parallax with mouse (optional but subtle)
-      window.addEventListener('mousemove', (e) => {
-        const x = (e.clientX / window.innerWidth - 0.5) * 2;
-        const y = (e.clientY / window.innerHeight - 0.5) * 2;
-        const rx = Math.max(-1.2, Math.min(1.2, -y * 1.2));
-        const ry = Math.max(-1.2, Math.min(1.2, x * 1.2));
-        card.style.transform = `translateY(0) rotateX(${rx}deg) rotateY(${ry}deg)`;
-      }, { passive:true });
     })();
   </script>
 </body>
