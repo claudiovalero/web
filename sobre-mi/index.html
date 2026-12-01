@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sobre mí · Claudio Valero</title>
+  <meta name="description" content="Biografía de Claudio Valero: coordinador editorial de ADSLZone, más de 10 años en periodismo tecnológico y creador de contenido en TikTok, Instagram y YouTube.">
+  <link rel="canonical" href="https://claudiovalero.com/sobre-mi/">
+  <meta name="author" content="Claudio Valero">
+
+  <meta property="og:site_name" content="Claudio Valero">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Sobre mí · Claudio Valero">
+  <meta property="og:description" content="Coordinador editorial de ADSLZone y creador de contenido. Biografía y trayectoria.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://claudiovalero.com/sobre-mi/">
+  <meta property="og:image" content="https://claudiovalero.com/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@claudio_valero">
+
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0f19" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- La entidad Person completa está en la portada (#person); aquí solo se referencia -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://claudiovalero.com/sobre-mi/#webpage",
+        "url": "https://claudiovalero.com/sobre-mi/",
+        "name": "Sobre mí · Claudio Valero",
+        "inLanguage": "es-ES",
+        "isPartOf": { "@id": "https://claudiovalero.com/#website" },
+        "mainEntity": { "@id": "https://claudiovalero.com/#person" },
+        "breadcrumb": { "@id": "https://claudiovalero.com/sobre-mi/#breadcrumb" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://claudiovalero.com/sobre-mi/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://claudiovalero.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Sobre mí", "item": "https://claudiovalero.com/sobre-mi/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root{
+      --bgTop:#f6f7fb; --bgBot:#ffffff;
+      --card: rgba(255,255,255,.72);
+      --stroke: rgba(10,10,12,.10);
+      --text: rgba(10,10,12,.92);
+      --muted: rgba(10,10,12,.58);
+      --btn: rgba(10,10,12,.045);
+      --shadow: 0 26px 80px rgba(10,10,12,.12);
+      --radius: 32px;
+      --focus: rgba(0,120,255,.22);
+      --easeIOS: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bgTop:#0b0f19; --bgBot:#05070c;
+        --card: rgba(255,255,255,.10);
+        --stroke: rgba(255,255,255,.16);
+        --text: rgba(255,255,255,.95);
+        --muted: rgba(255,255,255,.68);
+        --btn: rgba(255,255,255,.08);
+        --shadow: 0 22px 70px rgba(0,0,0,.48);
+        --focus: rgba(120,180,255,.55);
+      }
+    }
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      padding:
+        calc(22px + env(safe-area-inset-top))
+        calc(22px + env(safe-area-inset-right))
+        calc(22px + env(safe-area-inset-bottom))
+        calc(22px + env(safe-area-inset-left));
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display","SF Pro Text", system-ui, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 600px at 18% 12%, rgba(0,122,255,.20), transparent 55%),
+        radial-gradient(750px 520px at 86% 22%, rgba(175,82,222,.16), transparent 60%),
+        radial-gradient(700px 500px at 60% 90%, rgba(52,199,89,.10), transparent 55%),
+        linear-gradient(180deg, var(--bgTop), var(--bgBot));
+      background-attachment: fixed;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .card{
+      margin: clamp(16px, 6vh, 64px) 0;
+      width:100%;
+      max-width: 640px;
+      align-self:flex-start;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 34px clamp(22px, 5vw, 44px) 28px;
+      border: 0.5px solid var(--stroke);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px) saturate(140%);
+      -webkit-backdrop-filter: blur(14px) saturate(140%);
+      animation: enter .42s var(--easeIOS) both;
+    }
+    @keyframes enter{ from{ opacity:0; transform: translateY(8px); } }
+    @media (prefers-reduced-motion: reduce){ .card{ animation:none; } }
+
+    .back{
+      display:inline-block;
+      font-size:14px;
+      font-weight:600;
+      color: var(--muted);
+      text-decoration:none;
+      padding: 6px 10px;
+      margin: -6px 0 0 -10px;
+      border-radius: 12px;
+    }
+    .back:hover{ background: var(--btn); color: var(--text); }
+    a:focus-visible{ outline:none; box-shadow: 0 0 0 4px var(--focus); }
+
+    header{
+      display:flex;
+      align-items:center;
+      gap:18px;
+      margin: 18px 0 8px;
+    }
+    header img{
+      width:84px; height:84px;
+      border-radius: 28px;
+      object-fit:cover;
+      flex:none;
+      box-shadow: 0 10px 28px rgba(0,0,0,.10);
+    }
+    h1{ margin:0; font-size: 30px; letter-spacing:-0.035em; line-height:1.1; }
+    .role{ margin-top:6px; font-size:15px; color: var(--muted); }
+
+    h2{
+      margin: 30px 0 8px;
+      font-size: 17px;
+      letter-spacing: -0.01em;
+    }
+    p, li{ font-size: 16px; line-height: 1.6; }
+    p{ margin: 10px 0; }
+    ul{ margin: 8px 0; padding-left: 1.2em; }
+    a{ color: inherit; text-underline-offset: 3px; }
+
+    footer{
+      margin-top: 30px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <a class="back" href="/">← Inicio</a>
+
+    <header>
+      <img src="/avatar.jpg" alt="Claudio Valero" width="84" height="84">
+      <div>
+        <h1>Claudio Valero</h1>
+        <div class="role">Coordinador editorial de ADSLZone · Creador de contenido</div>
+      </div>
+    </header>
+
+    <p>
+      Soy Claudio Valero, coordinador editorial de
+      <a href="https://www.adslzone.net/autor/cvalero/" rel="noopener me" target="_blank">ADSLZone</a>
+      y creador de contenido digital. Llevo más de diez años dedicado al periodismo tecnológico.
+    </p>
+    <p>
+      He escrito sobre operadores y telecomunicaciones, redes, Windows, software, inteligencia artificial y videojuegos,
+      combinando el análisis técnico con un enfoque divulgativo. Desde mi puesto en el grupo coordino la estrategia
+      editorial y SEO, para que la tecnología llegue a todos los públicos con contenidos útiles.
+    </p>
+
+    <h2>Creador de contenido</h2>
+    <p>
+      En mis canales personales explico la actualidad y cómo afecta a nuestro día a día, en formato de vídeo corto y
+      con un lenguaje directo.
+    </p>
+
+    <h2>Perfiles oficiales</h2>
+    <ul>
+      <li><a href="https://www.adslzone.net/autor/cvalero/" rel="noopener me" target="_blank">Artículos en ADSLZone</a></li>
+      <li><a href="https://www.tiktok.com/@claudio_valero" rel="noopener me" target="_blank">TikTok</a></li>
+      <li><a href="https://www.instagram.com/claudiovalero/" rel="noopener me" target="_blank">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@ClaudioValero" rel="noopener me" target="_blank">YouTube</a></li>
+      <li><a href="https://www.linkedin.com/in/claudiovalero/" rel="noopener me" target="_blank">LinkedIn</a></li>
+      <li><a href="https://x.com/claudio_valero" rel="noopener me" target="_blank">X</a></li>
+      <li><a href="https://www.facebook.com/claudiovalero" rel="noopener me" target="_blank">Facebook</a></li>
+    </ul>
+
+    <footer>© 2026 Claudio Valero</footer>
+  </main>
+</body>
+</html>

@@ -4,15 +4,82 @@
   <meta charset="utf-8">
   <!-- ✅ iOS: viewport-fit para safe-area -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Claudio Valero</title>
+  <title>Claudio Valero · Web oficial, biografía y redes sociales</title>
 
-  <meta name="description" content="Claudio Valero · Coordinador Editorial · Tecnología">
-  <meta property="og:title" content="Claudio Valero">
-  <meta property="og:description" content="Coordinador Editorial · Tecnología">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://claudiovalero.com">
+  <meta name="description" content="Web oficial de Claudio Valero, coordinador editorial de ADSLZone y creador de contenido. Más de 10 años en periodismo tecnológico. Biografía y perfiles oficiales.">
+  <link rel="canonical" href="https://claudiovalero.com/">
+  <meta name="author" content="Claudio Valero">
+
+  <meta property="og:site_name" content="Claudio Valero">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Claudio Valero · Web oficial">
+  <meta property="og:description" content="Coordinador editorial de ADSLZone y creador de contenido. Biografía y perfiles oficiales.">
+  <meta property="og:type" content="profile">
+  <meta property="profile:first_name" content="Claudio">
+  <meta property="profile:last_name" content="Valero">
+  <meta property="og:url" content="https://claudiovalero.com/">
   <meta property="og:image" content="https://claudiovalero.com/og.jpg">
+  <meta property="og:image:alt" content="Claudio Valero">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@claudio_valero">
+  <meta name="twitter:creator" content="@claudio_valero">
+
+  <!-- Datos estructurados: identidad (Person) y página de perfil -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://claudiovalero.com/#person",
+        "name": "Claudio Valero",
+        "url": "https://claudiovalero.com/",
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://claudiovalero.com/#foto",
+          "url": "https://claudiovalero.com/avatar.jpg",
+          "caption": "Claudio Valero"
+        },
+        "jobTitle": "Coordinador editorial",
+        "description": "Coordinador editorial de ADSLZone y creador de contenido, con más de 10 años en periodismo tecnológico.",
+        "worksFor": {
+          "@type": "NewsMediaOrganization",
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/"
+        },
+        "knowsAbout": ["Periodismo tecnológico", "Telecomunicaciones", "Operadores", "Inteligencia artificial", "SEO", "Estrategia de contenidos"],
+        "nationality": { "@type": "Country", "name": "España" },
+        "sameAs": [
+          "https://www.adslzone.net/autor/cvalero/",
+          "https://www.tiktok.com/@claudio_valero",
+          "https://www.instagram.com/claudiovalero/",
+          "https://www.youtube.com/@ClaudioValero",
+          "https://www.linkedin.com/in/claudiovalero/",
+          "https://x.com/claudio_valero",
+          "https://www.facebook.com/claudiovalero"
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://claudiovalero.com/#webpage",
+        "url": "https://claudiovalero.com/",
+        "name": "Claudio Valero · Web oficial",
+        "inLanguage": "es-ES",
+        "isPartOf": { "@id": "https://claudiovalero.com/#website" },
+        "mainEntity": { "@id": "https://claudiovalero.com/#person" },
+        "primaryImageOfPage": { "@id": "https://claudiovalero.com/#foto" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://claudiovalero.com/#website",
+        "url": "https://claudiovalero.com/",
+        "name": "Claudio Valero",
+        "inLanguage": "es-ES",
+        "publisher": { "@id": "https://claudiovalero.com/#person" }
+      }
+    ]
+  }
+  </script>
 
   <!-- ✅ iOS: color de la barra superior en Safari -->
   <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
@@ -143,7 +210,7 @@
     }
 
     /* ✅ iOS: aparición escalonada */
-    .avatar, h1, .role, .links, footer{
+    .avatar, h1, .role, .bio, .more, .links, footer{
       opacity:0;
       transform: translateY(8px);
       animation: itemIn .45s var(--easeIOS) forwards;
@@ -151,6 +218,8 @@
     .avatar{ animation-delay: .05s; }
     h1{ animation-delay: .10s; }
     .role{ animation-delay: .14s; }
+    .bio{ animation-delay: .16s; }
+    .more{ animation-delay: .17s; }
     .links{ animation-delay: .18s; }
     footer{ animation-delay: .22s; }
 
@@ -161,7 +230,7 @@
     @media (prefers-reduced-motion: reduce){
       .card{ animation:none; transform:none; opacity:1; }
       .btn{ transition:none; }
-      .avatar, h1, .role, .links, footer{ animation:none; opacity:1; transform:none; }
+      .avatar, h1, .role, .bio, .more, .links, footer{ animation:none; opacity:1; transform:none; }
     }
 
     .avatar{
@@ -195,8 +264,28 @@
       color: var(--muted);
     }
 
+    .bio{
+      margin: 16px auto 0;
+      max-width: 34ch;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .more{
+      display:inline-block;
+      margin-top: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 12px;
+    }
+    .more:hover{ background: var(--btn); }
+    .more:focus-visible{ outline:none; box-shadow: 0 0 0 4px var(--focus); }
+
     .links{
-      margin-top: 26px;
+      margin-top: 22px;
       display:grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
@@ -298,33 +387,41 @@
     </div>
 
     <h1>Claudio Valero</h1>
-    <div class="role">Coordinador Editorial · Tecnología</div>
+    <div class="role">Coordinador editorial de ADSLZone · Creador de contenido</div>
 
-    <section class="links">
-      <a class="btn" href="https://claudiovalero.com" aria-label="Web">
+    <p class="bio">
+      Más de 10 años en periodismo tecnológico: operadores, redes, software e inteligencia artificial.
+      En mis canales personales explico la actualidad y cómo nos afecta en el día a día.
+    </p>
+
+    <a class="more" href="/sobre-mi/">Sobre mí →</a>
+
+    <section class="links" aria-label="Perfiles oficiales">
+      <a class="btn" href="https://www.adslzone.net/autor/cvalero/" target="_blank" rel="noopener me" aria-label="Mis artículos en ADSLZone">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="10"></circle>
-          <line x1="2" y1="12" x2="22" y2="12"></line>
-          <line x1="12" y1="2" x2="12" y2="22"></line>
+          <rect x="4" y="3.5" width="16" height="17" rx="2.5"></rect>
+          <line x1="8" y1="8.5" x2="16" y2="8.5"></line>
+          <line x1="8" y1="12" x2="16" y2="12"></line>
+          <line x1="8" y1="15.5" x2="13" y2="15.5"></line>
         </svg>
-        Web
+        ADSLZone
       </a>
 
-      <a class="btn" href="https://www.facebook.com/claudiovalero" target="_blank" rel="noopener" aria-label="Facebook">
+      <a class="btn" href="https://www.facebook.com/claudiovalero" target="_blank" rel="noopener me" aria-label="Facebook">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M14 8.5V7.2c0-.9.7-1.7 1.7-1.7H18V2h-2.8A5.2 5.2 0 0010 7.2v1.3H7v3.4h3V22h4V12h3.2l.8-3.4H14Z" style="fill:currentColor;stroke:none"></path>
         </svg>
         Facebook
       </a>
 
-      <a class="btn" href="https://x.com/claudio_valero" target="_blank" rel="noopener" aria-label="X">
+      <a class="btn" href="https://x.com/claudio_valero" target="_blank" rel="noopener me" aria-label="X">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M4 4h4.4l4.1 5.4L17.3 4H20l-6.1 7.5L20.6 20H16.2l-4.5-5.9L6.9 20H4l6.4-7.9L4 4Z" style="fill:currentColor;stroke:none"></path>
         </svg>
         X
       </a>
 
-      <a class="btn" href="https://www.instagram.com/claudiovalero/" target="_blank" rel="noopener" aria-label="Instagram">
+      <a class="btn" href="https://www.instagram.com/claudiovalero/" target="_blank" rel="noopener me" aria-label="Instagram">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"></rect>
           <circle cx="12" cy="12" r="4.2"></circle>
@@ -333,7 +430,7 @@
         Instagram
       </a>
 
-      <a class="btn" href="https://www.tiktok.com/@claudio_valero" target="_blank" rel="noopener" aria-label="TikTok">
+      <a class="btn" href="https://www.tiktok.com/@claudio_valero" target="_blank" rel="noopener me" aria-label="TikTok">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M14 3v10.2a3.8 3.8 0 11-3-3.7"></path>
           <path d="M14 3c.9 2.7 2.8 4.6 5.5 5.4"></path>
@@ -341,7 +438,7 @@
         TikTok
       </a>
 
-      <a class="btn" href="https://www.linkedin.com/in/claudiovalero/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <a class="btn" href="https://www.linkedin.com/in/claudiovalero/" target="_blank" rel="noopener me" aria-label="LinkedIn">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M6.5 9H3.8v12h2.7V9Z" style="fill:currentColor;stroke:none"></path>
           <path d="M5.15 3.5a1.6 1.6 0 100 3.2 1.6 1.6 0 000-3.2Z" style="fill:currentColor;stroke:none"></path>
@@ -350,7 +447,7 @@
         LinkedIn
       </a>
 
-      <a class="btn" href="https://www.youtube.com/@ClaudioValero" target="_blank" rel="noopener" aria-label="YouTube">
+      <a class="btn" href="https://www.youtube.com/@ClaudioValero" target="_blank" rel="noopener me" aria-label="YouTube">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M21 8.2a3 3 0 00-2.1-2.1C17.2 5.6 12 5.6 12 5.6s-5.2 0-6.9.5A3 3 0 003 8.2 31.7 31.7 0 003 12a31.7 31.7 0 00.1 3.8 3 3 0 002.1 2.1c1.7.5 6.9.5 6.9.5s5.2 0 6.9-.5a3 3 0 002.1-2.1A31.7 31.7 0 0021 12a31.7 31.7 0 000-3.8Z"></path>
           <path d="M10.5 9.7v4.6L15 12l-4.5-2.3Z" style="fill:currentColor;stroke:none"></path>
