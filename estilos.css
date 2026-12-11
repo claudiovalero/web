@@ -82,7 +82,8 @@ a:focus-visible{ outline:none; box-shadow: 0 0 0 4px var(--focus); border-radius
 }
 .nav a:hover{ background: var(--btn); color: var(--text); }
 .nav a[aria-current="page"]{ color: var(--text); background: var(--btnHover); }
-.nav a.destacado{ background: var(--accent); color: var(--accentText); }
+.nav a.destacado{ color: var(--accent); }
+.nav a.destacado[aria-current="page"]{ color: var(--accent); background: var(--btnHover); }
 @media (max-width: 420px){ .nav{ gap:2px; padding:5px; } .nav a{ padding: 8px 8px; font-size: 13px; } }
 
 /* Tarjetas */
