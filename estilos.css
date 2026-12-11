@@ -1,0 +1,143 @@
+/* Estilos comunes de claudiovalero.com (mismo diseño de cristal que la versión anterior) */
+:root{
+  --bgTop:#f6f7fb; --bgBot:#ffffff;
+  --card: rgba(255,255,255,.72);
+  --card2: rgba(255,255,255,.58);
+  --stroke: rgba(10,10,12,.10);
+  --text: rgba(10,10,12,.92);
+  --muted: rgba(10,10,12,.60);
+  --btn: rgba(10,10,12,.045);
+  --btnHover: rgba(10,10,12,.075);
+  --btnPressed: rgba(10,10,12,.10);
+  --accent: #0a66d8;
+  --accentText: #ffffff;
+  --shadow: 0 26px 80px rgba(10,10,12,.12);
+  --radius: 32px;
+  --focus: rgba(0,120,255,.30);
+  --easeIOS: cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bgTop:#0b0f19; --bgBot:#05070c;
+    --card: rgba(255,255,255,.10);
+    --card2: rgba(255,255,255,.12);
+    --stroke: rgba(255,255,255,.16);
+    --text: rgba(255,255,255,.95);
+    --muted: rgba(255,255,255,.70);
+    --btn: rgba(255,255,255,.08);
+    --btnHover: rgba(255,255,255,.13);
+    --btnPressed: rgba(255,255,255,.18);
+    --accent: #ffd60a;
+    --accentText: #0b0f19;
+    --shadow: 0 22px 70px rgba(0,0,0,.48);
+    --focus: rgba(120,180,255,.60);
+  }
+}
+
+*{ box-sizing:border-box; }
+body{
+  margin:0;
+  min-height:100vh;
+  padding:
+    calc(14px + env(safe-area-inset-top))
+    calc(16px + env(safe-area-inset-right))
+    calc(22px + env(safe-area-inset-bottom))
+    calc(16px + env(safe-area-inset-left));
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display","SF Pro Text", system-ui, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(900px 600px at 18% 12%, rgba(0,122,255,.20), transparent 55%),
+    radial-gradient(750px 520px at 86% 22%, rgba(175,82,222,.16), transparent 60%),
+    radial-gradient(700px 500px at 60% 90%, rgba(52,199,89,.10), transparent 55%),
+    linear-gradient(180deg, var(--bgTop), var(--bgBot));
+  background-attachment: fixed;
+  -webkit-tap-highlight-color: transparent;
+}
+a{ color: inherit; text-underline-offset: 3px; }
+a:focus-visible{ outline:none; box-shadow: 0 0 0 4px var(--focus); border-radius: 10px; }
+
+.salto{ position:absolute; left:-9999px; }
+.salto:focus{ left:16px; top:16px; z-index:10; padding:10px 14px; background: var(--bgTop); border-radius:12px; }
+
+.wrap{ width:100%; max-width: 760px; margin: 0 auto; }
+
+/* Menú */
+.nav{
+  display:flex; flex-wrap:wrap; justify-content:center; gap:4px;
+  margin: 0 auto 18px; padding: 6px;
+  width: fit-content; max-width:100%;
+  background: var(--card);
+  border: 0.5px solid var(--stroke);
+  border-radius: 22px;
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+}
+.nav a{
+  padding: 9px 13px; border-radius: 16px;
+  font-size: 14px; font-weight: 600; text-decoration:none; color: var(--muted);
+}
+.nav a:hover{ background: var(--btn); color: var(--text); }
+.nav a[aria-current="page"]{ color: var(--text); background: var(--btnHover); }
+.nav a.destacado{ background: var(--accent); color: var(--accentText); }
+@media (max-width: 420px){ .nav{ gap:2px; padding:5px; } .nav a{ padding: 8px 8px; font-size: 13px; } }
+
+/* Tarjetas */
+.card{
+  position:relative;
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 34px clamp(20px, 5vw, 44px) 30px;
+  border: 0.5px solid var(--stroke);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  margin-bottom: 18px;
+  animation: enter .42s var(--easeIOS) both;
+}
+@keyframes enter{ from{ opacity:0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce){ .card{ animation:none; } .btn{ transition:none; } }
+
+h1{ margin:0; font-size: clamp(30px, 6vw, 40px); letter-spacing:-0.035em; line-height:1.08; }
+h2{ margin: 0 0 10px; font-size: 20px; letter-spacing: -0.02em; }
+h3{ margin: 22px 0 6px; font-size: 16px; }
+p, li{ font-size: 16px; line-height: 1.6; }
+p{ margin: 10px 0; }
+ul{ margin: 8px 0; padding-left: 1.2em; }
+.muted{ color: var(--muted); }
+.lema{ font-weight: 700; letter-spacing: -0.01em; }
+
+/* Botones */
+.acciones{ display:flex; flex-wrap:wrap; gap:10px; margin-top: 18px; }
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  padding: 12px 16px; border-radius: 18px;
+  border: 0.5px solid var(--stroke);
+  background: var(--btn); color: var(--text);
+  text-decoration:none; font-size: 15px; font-weight: 600; line-height: 1.1;
+  transition: transform .12s var(--easeIOS), background .12s var(--easeIOS), box-shadow .12s var(--easeIOS);
+}
+.btn:hover{ background: var(--btnHover); transform: translateY(-1px); box-shadow: 0 10px 24px rgba(10,10,12,.08); }
+.btn:active{ background: var(--btnPressed); transform: scale(.985); }
+.btn:focus-visible{ border-radius: 18px; }
+.btn-principal{ background: var(--accent); color: var(--accentText); border-color: transparent; }
+.btn-principal:hover{ background: var(--accent); filter: brightness(1.06); }
+
+/* Redes */
+.icon{ width:18px; height:18px; flex:none; }
+.redes{ display:grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; margin-top: 14px; }
+.redes .btn{ justify-content:flex-start; font-size: 14.5px; }
+
+/* Listas en rejilla */
+.rejilla{ display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px 18px; padding:0; list-style:none; }
+.rejilla li{ padding-left: 18px; position:relative; }
+.rejilla li::before{ content:""; position:absolute; left:2px; top:.68em; width:7px; height:7px; border-radius:50%; background: var(--accent); }
+.etiquetas{ display:flex; flex-wrap:wrap; gap:8px; padding:0; list-style:none; }
+.etiquetas li{ font-size:14.5px; padding: 6px 12px; border-radius: 999px; background: var(--btn); border: 0.5px solid var(--stroke); }
+
+/* Pie */
+.pie{ text-align:center; font-size: 13px; color: var(--muted); padding: 6px 0 10px; }
+.pie .iconos{ display:flex; flex-wrap:wrap; justify-content:center; gap:0; margin-bottom: 10px; }
+.pie .iconos a{ display:inline-flex; padding: 9px 8px; border-radius: 14px; color: var(--muted); }
+.pie .iconos a:hover{ background: var(--btn); color: var(--text); }
+.pie nav{ margin-top: 6px; }
+.pie nav a{ color: var(--muted); margin: 0 6px; }
