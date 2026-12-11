@@ -11,6 +11,8 @@
   --btnPressed: rgba(10,10,12,.10);
   --accent: #0a66d8;
   --accentText: #ffffff;
+  --primary: rgba(10,10,12,.92);
+  --primaryText: #ffffff;
   --shadow: 0 26px 80px rgba(10,10,12,.12);
   --radius: 32px;
   --focus: rgba(0,120,255,.30);
@@ -29,6 +31,8 @@
     --btnPressed: rgba(255,255,255,.18);
     --accent: #ffd60a;
     --accentText: #0b0f19;
+    --primary: rgba(255,255,255,.94);
+    --primaryText: #0b0f19;
     --shadow: 0 22px 70px rgba(0,0,0,.48);
     --focus: rgba(120,180,255,.60);
   }
@@ -119,8 +123,8 @@ ul{ margin: 8px 0; padding-left: 1.2em; }
 .btn:hover{ background: var(--btnHover); transform: translateY(-1px); box-shadow: 0 10px 24px rgba(10,10,12,.08); }
 .btn:active{ background: var(--btnPressed); transform: scale(.985); }
 .btn:focus-visible{ border-radius: 18px; }
-.btn-principal{ background: var(--accent); color: var(--accentText); border-color: transparent; }
-.btn-principal:hover{ background: var(--accent); filter: brightness(1.06); }
+.btn-principal{ background: var(--primary); color: var(--primaryText); border-color: transparent; }
+.btn-principal:hover{ background: var(--primary); filter: brightness(1.08); }
 
 /* Redes */
 .icon{ width:18px; height:18px; flex:none; }
